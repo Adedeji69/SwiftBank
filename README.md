@@ -69,7 +69,7 @@ SwiftBank was created as a practical frontend development project to strengthen 
 
 ## Live Demo
 
-**[View SwiftBank Live Demo](YOUR_VERCEL_URL_HERE)**
+**[View SwiftBank Live Demo](https://swiftbank-sqi.vercel.app/)**
 
 The application is deployed using **Vercel**.
 
